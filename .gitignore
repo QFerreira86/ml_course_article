@@ -1,0 +1,13 @@
+# Never commit DAIC-WOZ or eRisk data, or anything derived from them (their licences forbid sharing)
+data/
+daic*/
+erisk*/
+fake_daic/
+fake_erisk/
+results/
+locks/
+*.csv
+*.zip
+__pycache__/
+.venv/
+*.venv/
